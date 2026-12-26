@@ -1,0 +1,17 @@
+package operators;
+
+public class TernaryDemo {
+    static void main() {
+        int a=25, b=40;
+        int max=(a>b) ? a:b;
+        System.out.println(max);
+
+        int num=7;
+        String type = (num%2==0) ? "Even":"odd";
+        System.out.println(type);
+
+        int marks =82;
+        String grade = marks >=90 ? "A+" :marks>=75?"A" :marks>=60?"B":"c";
+        System.out.println(grade);
+    }
+}
